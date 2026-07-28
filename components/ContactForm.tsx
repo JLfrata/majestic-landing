@@ -1,3 +1,5 @@
+"use client";
+
 import { WHATSAPP_LINK } from "./Header";
 import { IconWhatsApp } from "./icons";
 
